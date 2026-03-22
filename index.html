@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <!-- This connects the CSS file so buttons get nice colors and shape -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main calculator box -->
+  <div class="calculator">
+
+    <!-- The blue screen at the top where numbers appear -->
+    <input type="text" id="display" readonly value="0">
+
+    <!-- All buttons live inside this grid -->
+     <div class="buttons-grid">
+
+      <!-- Row 1 - starts with 1 2 3 like the Figma picture -->
+      <button class="btn digit">1</button>
+      <button class="btn digit">2</button>
+      <button class="btn digit">3</button>
+      <button class="btn operator">×</button> <!-- multiply -->
+      <button class="btn operator">÷</button> <!-- divide -->
+
+      <!-- Row 2 -->
+      <button class="btn digit">4</button>
+      <button class="btn digit">5</button>
+      <button class="btn digit">6</button>
+      <button class="btn operator">+</button>
+      <button class="btn operator">-</button>
+
+      <!-- Row 3 -->
+      <button class="btn digit">7</button>
+      <button class="btn digit">8</button>
+      <button class="btn digit">9</button>
+        <button class="btn clear" data-action="clear">c</button> <!-- AC or all clear -->
+        <button class="btn operator">%</button> <!-- percentage -->
+
+      <!-- Bottom row -->
+      <button class="btn digit">.</button>
+      <button class="btn digit zero">0</button> <!-- 0 is bigger -->
+      <button class="btn backspace" data-action="backspace">←</button> <!-- backspace -->
+      <button class="btn equals" data-action="equals">=</button> <!-- show answer -->
+
+    </div>
+  </div>
+
+  <!-- JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>

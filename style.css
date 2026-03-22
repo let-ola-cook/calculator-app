@@ -1,0 +1,88 @@
+/* Reset everything so no weird spaces */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Center the calculator on screen */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000; /* very dark background */
+}
+
+/* The calculator container */
+.calculator {
+  background: #0a0e17; /* dark navy color */
+  border-radius: 24px;
+  padding: 20px;
+  width: 380px;
+}
+
+/* Blue bar at the top for numbers */
+#display {
+  width: 100%;
+  height: 80px;
+  background: #1e40af; /* blue like in screenshot */
+  color: white;
+  font-size: 2.8rem;
+  text-align: right;
+  padding: 0 20px;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* Grid for all buttons - 5 columns */
+.buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+/* Style every button */
+.btn {
+  height: 68px;
+  font-size: 1.8rem;
+  border: none;
+  border-radius: 50%; /* round shape like screenshot */
+  cursor: pointer;
+  color: white;
+}
+
+/* When mouse goes over button */
+.btn:hover {
+  opacity: 0.8; /* gets a bit lighter */
+}
+
+/* Number buttons color */
+.digit {
+  background: #212529; /* dark gray */
+}
+
+/* Operator buttons color (× ÷ + - % A ← C) */
+.operator, .clear {
+  background: #f39c12; /* yellow-orange */
+}
+
+/* Backspace button: orange background with black symbol */
+.backspace {
+  background: #f39c12;
+  color: black;
+}
+
+/* Equals button */
+.equals {
+  background: #ffffff; /* white */
+  color: black;
+  border-radius: 34px; /* a bit taller */
+}
+
+/* Zero button is wider */
+.zero {
+  grid-column: span 2; /* takes two spaces */
+  border-radius: 34px;
+}
